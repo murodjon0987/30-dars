@@ -1,0 +1,25 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Jasurbek"
+    },
+    {
+      "id": "2",
+      "name": "sardor"
+    },
+    {
+      "id": "3",
+      "name": "Mirmaxmud"
+    },
+    {
+      "id": "4",
+      "name": "Osimxon"
+    },
+    {
+      "id": "5",
+      "name": "Murodjon"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
